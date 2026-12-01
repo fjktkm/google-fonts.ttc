@@ -6,12 +6,12 @@ This repository builds a single TrueType Collection containing all Google Fonts.
 
 ### Dataset
 
-When the repository is opened in its Dev Container, the Google Fonts dataset is
-downloaded automatically. Without the Dev Container, initialize the submodule
-manually:
+Download the Google Fonts dataset by initializing the submodule:
 
 ```console
-git submodule update --init --depth 1 data/google/fonts
+git submodule sync
+git submodule update --init --checkout --force --depth 1
+git submodule foreach 'git clean -fd'
 ```
 
 ### Build

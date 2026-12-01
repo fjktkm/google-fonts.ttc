@@ -16,8 +16,8 @@
       "type": "volume"
     },
     {
-      "source": "data-${devcontainerId}",
-      "target": "${containerWorkspaceFolder}/data",
+      "source": "third_party-${devcontainerId}",
+      "target": "${containerWorkspaceFolder}/third_party",
       "type": "volume"
     },
     {
@@ -29,8 +29,8 @@
   "containerEnv": {
     "UV_LINK_MODE": "copy"
   },
-  "onCreateCommand": "sudo chown -R vscode:vscode /home/vscode/.cache/uv .venv data output",
-  "postCreateCommand": "uv sync --locked && git submodule update --init --depth 1 data/google/fonts",
+  "onCreateCommand": "sudo chown -R vscode:vscode /home/vscode/.cache/uv .venv third_party output",
+  "postCreateCommand": "uv sync --locked",
   "customizations": {
     "vscode": {
       "extensions": [

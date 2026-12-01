@@ -7,7 +7,7 @@ import uharfbuzz as hb
 from fontTools.ttLib import TTCollection, TTFont
 
 FONT_PATTERNS = ("apache/*/*.ttf", "ofl/*/*.ttf", "ufl/*/*.ttf")
-FONT_ROOT = Path("data/google/fonts")
+FONT_ROOT = Path("third_party/google/fonts")
 OUTPUT = Path("output/google-fonts.ttc")
 SVG = int.from_bytes(b"SVG ", "big")
 KERN = int.from_bytes(b"kern", "big")
